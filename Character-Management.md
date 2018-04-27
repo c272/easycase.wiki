@@ -24,4 +24,4 @@ That's all. If you're posing the character, the likelihood is that you want them
 ## Setting Current Character
 Setting the current character in game is now more of a legacy feature, and is only used as a quick way to set a character on screen in their default pose. To do this, select the "Current Char" button on the main menu, and select the character you wish to set on-screen from the combo box. When this is done, your character will be enabled on screen as their "normal" pose, and the console will output "`Set ____ as current character.`".
 
-If you have any errors when using these functions, please check the common errors page, found [here](). After looking at that page, if none of the solutions work, feel free to contact me on Github [here](http://github.com/c272)
+If you have any errors when using these functions, please check the common errors page, found [here](). After looking at that page, if none of the solutions work, feel free to contact me on Github [here](http://github.com/c272).
