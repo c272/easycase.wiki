@@ -4,5 +4,4 @@ To change backgrounds within the program, click the "Background" button on the m
 ## Special Backgrounds
 Some backgrounds have special properties, such as the courtroom overview, which can include several different moving sprites and animations. When selecting a special background in the editor, here's a list of what will display by default:
 
-Courtroom Overview:
-_Blank area, with no gallery, judge, prosecution or defense._
+Courtroom Overview:  _Blank area, with no gallery, judge, prosecution or defense._
