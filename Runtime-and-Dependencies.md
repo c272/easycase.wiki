@@ -16,5 +16,5 @@ DirectX 9: [Download](https://www.microsoft.com/en-gb/download/details.aspx?id=3
 
 If you have any problems installing one of these packages or encounter an error, please contact Microsoft and not us. We won't know how to fix it, they likely will. Don't forget to search for your error before contacting support.
 
-Once all of these packages are installed, click [here]() to go to the installation wiki page.
+Once all of these packages are installed, click [here](installing-easycase) to go to the installation wiki page.
 
