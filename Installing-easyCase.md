@@ -1,7 +1,7 @@
 The installation of easyCase is extremely simple, and can be completed by following the steps shown below. _If you haven't already viewed it, go and look at the [dependencies article](runtime-and-dependencies) before installing the software._
 
 To install easyCase:
-1. Go to the [easyCase website](http://easycase.me).
+1. Go to the [easyCase website](http://c272.github.io/easycase).
 2. Click 'Downloads'.
 3. Download the latest source .ZIP file.
 4. Unpack the .ZIP file to your desired directory.
