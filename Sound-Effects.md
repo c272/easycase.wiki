@@ -29,4 +29,4 @@ If you had a directory structure like this:
   etc.
 
 You would go into the menu bar at the top inside "Sound", and click "Play SFX". Then, you would type in ```pw/customsounds/mycustomsound.wav```, and it would select the sound for use at that point in the project.
-If you experience any errors when saving or loading, please check the common errors page, found [here](). If the error still persists, you can contact me on Github [here](github.com/c272).
+If you experience any errors when using these features, please check the common errors page, found [here](). If the error still persists, you can contact me on Github [here](github.com/c272).
