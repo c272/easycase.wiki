@@ -1,3 +1,5 @@
+**easyCase 1.1 Documentation, OUT OF DATE!**
+
 ## Creating Evidence
 In easyCase, if you want to create evidence in a case, simply navigate to the main menu and click "Give Evidence". Upon doing this, a new menu will pop up including boxes for evidence name, evidence graphic and evidence descriptions for short and long. At the moment (v0.2.4) there is only one evidence graphic available, that being the evidence badge. In the future, however, more graphics will be added for further dexterity. Upon completing the form and clicking "OK", the console will output "`Gave player _____`". You've successfully given evidence to the player. 
 
