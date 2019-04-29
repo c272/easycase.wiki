@@ -1,4 +1,4 @@
-**Note: These scenes are still very experimental, and aren't stable in the latest build, but will be updated in rolling releases.**
+**easyCase 1.1 Documentation, OUT OF DATE!**
 
 # Starting a Court Scene
 To start a court scene, simply click the button on the main screen labeled "Start Court Scene". This will make the editor enter "Court Mode", allowing you to switch between all the stands and areas in court through the provided buttons. When clicking the "Start Court Scene" button, the scene switches automatically to the courtroom overview, with people and judge/lawyers absent. After this, you can switch to whichever court scene is desired, and pose characters with in-court animations.
