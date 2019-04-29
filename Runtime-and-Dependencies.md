@@ -7,12 +7,11 @@ To run the easyCase software, you must have the following programs _already prei
 ## Downloads
 If you do not have all of these packages preinstalled, here are links to their sources and where to install them.
 
-.NET Framework: [Download](https://www.microsoft.com/en-gb/download/details.aspx?id=30653)
-
-Visual C++: [Download](https://www.microsoft.com/en-gb/download/details.aspx?id=48145)
-
-DirectX 9: [Download](https://www.microsoft.com/en-gb/download/details.aspx?id=34429)
-
+| Dependency  | Download Link |
+| ------------- | ------------- |
+| .NET Framework | [Download](https://www.microsoft.com/en-gb/download/details.aspx?id=30653)  |
+| Visual C++ | [Download](https://www.microsoft.com/en-gb/download/details.aspx?id=48145) |
+| DirectX 9 | [Download](https://www.microsoft.com/en-gb/download/details.aspx?id=34429)  |
 
 If you have any problems installing one of these packages or encounter an error, please contact Microsoft and not us. We won't know how to fix it, they likely will. Don't forget to search for your error before contacting support.
 
