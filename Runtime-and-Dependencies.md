@@ -1,7 +1,7 @@
 ## Requirements
 To run the easyCase software, you must have the following programs _already preinstalled_ on your computer:
-- .NET Framework 4.5 (Microsoft)
-- Visual C++ 2015
+- .NET Framework 4.6 (Microsoft)
+- Visual C++ 2015/2013
 - DirectX 9 (D3D9)
 
 ## Downloads
