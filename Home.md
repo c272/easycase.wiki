@@ -3,7 +3,12 @@ Welcome to the easyCase 2 documentation, written by C272. This respository aims 
 
 ## Navigation
 ### General
+*Navigation*
+- [Home]()
+
+*Debugging*
 - [Common Issues]()
+- [Where do I ask questions?]()
 
 ### easyCase (User)
 *Installation*
