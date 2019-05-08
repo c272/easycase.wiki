@@ -1,4 +1,4 @@
-# SDK Dependencies
+# Dependencies
 This page details all the dependencies that the easyCase SDK requires in order to be used.
 The table below outlines all of them, and their individual GitHub repositories.
 
