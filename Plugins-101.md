@@ -16,7 +16,7 @@ To create a new plugin, make a new project of type "Class Library (C#)" targetin
 
 All plugins must implement this interface to detail their name, version, and other metadata for the main program to read. Here's an example class which implements `IPlugin`:
 
-```
+```csharp
 using easyCaseSDK;
 
 public class YellowThemeInfo : IPlugin
