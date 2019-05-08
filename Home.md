@@ -34,8 +34,8 @@ Welcome to the easyCase 2 documentation, written by C272. This respository aims 
 - [SDK Dependencies](https://github.com/c272/easycase/wiki/SDK-Dependencies)
 
 *Plugin Introduction*
-- [Plugins 101]()
-- [Creating a Simple Plugin]()
+- [Plugins 101](https://github.com/c272/easycase/wiki/Plugins-101)
+- [Creating a Simple Plugin](https://github.com/c272/easycase/wiki/Creating-a-Simple-Plugin)
 
 *Theme Plugins*
 - [Theme Plugin Guide]()
