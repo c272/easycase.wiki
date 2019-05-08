@@ -10,7 +10,7 @@ All plugins in easyCase are C# class libraries that implement simple and broad i
     - easyCase.exe
 ```
 
-## Creating a Simple Plugin
+## The Basics
 
 To create a new plugin, make a new project of type "Class Library (C#)" targeting .NET 4.6.x, and add the easyCase SDK as a reference. If you don't know how to do that, read [here.](https://github.com/c272/easycase/wiki/easyCase-SDK-Overview) After this, you need to create a class that implements `easyCaseSDK.IPlugin`.
 
