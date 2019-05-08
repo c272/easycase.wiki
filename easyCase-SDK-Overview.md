@@ -26,3 +26,9 @@ The important components that make up the SDK (as of writing) are:
 ```
 The listed interfaces are the only way that a plugin can communicate with the main program, so must be implemented for a plugin to function.
 
+## Usage
+To use the SDK, simply include the DLL (`easyCaseSDK.dll`) in a **C# Class Library** project as a reference, and add the following at the top of your files:
+
+`using easyCaseSDK;`
+
+If Visual Studio complains about missing any dependencies (such as `System.Windows.Forms.Ribbon.dll`) you must obtain the latest build of those DLLs and include them as well. The required dependencies are listed on the [SDK dependencies wiki page.]()
