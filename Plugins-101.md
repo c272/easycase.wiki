@@ -4,10 +4,8 @@ All plugins in easyCase are C# class libraries that implement simple and broad i
 ```
 - easyCase2
     - easyCase
-        ...
         - plugins
             - YellowTheme.dll
         ...
     - easyCase.exe
-    ...
 ```
