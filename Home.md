@@ -30,8 +30,8 @@ Welcome to the easyCase 2 documentation, written by C272. This respository aims 
 
 ### easyCase (Developer)
 *Installing the SDK*
-- [easyCase SDK Overview]()
-- [SDK Dependencies]()
+- [easyCase SDK Overview](https://github.com/c272/easycase/wiki/easyCase-SDK-Overview)
+- [SDK Dependencies](https://github.com/c272/easycase/wiki/SDK-Dependencies)
 
 *Plugin Introduction*
 - [Plugins 101]()
