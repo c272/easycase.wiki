@@ -15,7 +15,7 @@ public class YellowTheme : IPluginTheme
 }
 ```
 
-After this, explicitly implement the interface with all the required colours, compile, and restart the program. You can then select your plugin's theme from the easyCase settings. Below is an example theme created for the beta release, which you can use as a reference.
+After this, explicitly implement the interface with all the required colours, compile, and restart the program. **Make sure your new build is in `easyCase\plugins\` before launching.** You can then select your plugin's theme from the easyCase settings. Below is an example theme created for the beta release, which you can use as a reference.
 
 **easyCase Light Theme (Official):**
 ```csharp
